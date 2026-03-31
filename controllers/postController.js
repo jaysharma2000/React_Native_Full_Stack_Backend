@@ -19,8 +19,8 @@ const createPostController = async (req, res) =>{
 
         post.save()
 
-        console.log(post)
-        console.log(req)
+        // console.log(post)
+        // console.log(req)
 
         return res.status(200).send({
             success: true,
@@ -140,7 +140,7 @@ const updatePostController = async (req, res) =>{
             message: "Post updated successfully",
             post
         })
-        
+
     }catch(error){
         console.log(`Error in updatePostController ${error.message}`)
         return res.status(500).send({

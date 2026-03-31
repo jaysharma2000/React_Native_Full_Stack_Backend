@@ -41,3 +41,4 @@ module.exports = {hashPassword, comparePassword}
 // exports.comparePassword = (password, hashed) => {
 //      return bcrypt.compare(password, hashed)
 // }
+
